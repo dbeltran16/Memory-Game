@@ -1,0 +1,80 @@
+# Memory Card Matching Game 🍎🍌
+
+## Overview
+
+This project is a simple **Memory Card Matching Game** built using **JavaScript, HTML, and CSS**. The goal of the game is to flip over two cards at a time and find matching pairs of fruit icons. The game tracks the number of attempts it takes to match all pairs.
+
+This project demonstrates fundamental **JavaScript DOM manipulation, event handling, game logic, and state management**.
+
+---
+
+## Features
+
+* 🍓 **Card Matching Gameplay** – Flip two cards to find matching pairs.
+* 🔀 **Random Card Shuffle** – Cards are shuffled every time the game starts.
+* 🔢 **Attempt Counter** – Tracks how many attempts the player makes.
+* 🔁 **Restart Button** – Restart the game at any time.
+* 🏆 **Win Detection** – Displays a congratulatory message when all pairs are matched.
+
+---
+
+## How the Game Works
+
+1. The game board is created with **pairs of fruit icons**.
+2. Cards are **shuffled randomly** each time the board loads.
+3. The player clicks a card to flip it.
+4. When **two cards are flipped**:
+
+   * If they match, they remain flipped.
+   * If they do not match, they flip back after a short delay.
+5. The game tracks the number of **attempts**.
+6. When **all cards are matched**, the game displays a **win message**.
+
+---
+
+## Technologies Used
+
+* **HTML** – Structure of the game board
+* **CSS** – Styling and card layout
+* **JavaScript** – Game logic and interactions
+
+Key JavaScript concepts used:
+
+* DOM Manipulation
+* Event Listeners
+* Arrays and Destructuring
+* Dataset Attributes
+* Timers (`setTimeout`)
+* Game State Management
+
+---
+
+## Project Structure
+
+```
+memory-game/
+│
+├── index.html      # Main HTML file
+├── style.css       # Game styling
+├── script.js       # Game logic
+└── README.md       # Project documentation
+```
+
+---
+
+## Installation / Running the Game
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open **index.html** in your web browser.
+
+No additional installation or dependencies are required.
+
+---
+
+## How to Play
+
+1. Click any card to reveal its icon.
+2. Click a second card to try to match it.
+3. If the cards match, they remain flipped.
+4. If they do not match, they flip back.
